@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>StyleTrim Website</title>
+	<link rel="stylesheet" href="index.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link
+	href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+	rel="stylesheet"/>
+	<link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-thin-rounded/css/uicons-thin-rounded.css'>
+	<link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-brands/css/uicons-brands.css'>
+	<link href="https://fonts.googleapis.com/css2?family=Cossette+Texte:wght@400;700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  </head>
+  <body>
+    <div class="fluid-container bg-dark">
+		<div class="container d-flex justify-content-between">
+			<div class="un-container d-flex justify-content-between pt-3">
+				<div class="address d-flex">
+					<i class="fi fi-tr-marker text-white mt-1"></i>
+					<p class="text-white">State Road 54 Trinity, Florida</p>
+				</div>
+				<div class="call d-flex">
+					<i class="ri-phone-line text-white"></i>
+					<p class="text-white">Call: 666 333 9999</p>
+				</div>
+			</div>
+			<div class="sub-container d-flex justify-content-end pt-3">
+				<p class="text-white ">Follow us:</p> 
+				<i class="fi fi-brands-facebook text-white mt-1"></i>
+				<i class="fi fi-brands-instagram text-white mt-1"></i>
+				<i class="fi fi-brands-twitter text-white mt-1"></i>
+			</div>
+		</div>
+	</div>
+	
+	<div class="navbar navbar-expand-sm bg-white p-3">
+		<div class="container">
+			<a href="#" class="navbar-brand"><img src="main-logo.png" alt="logo"></a>
+			<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#demo">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+			
+			<div class="collapse navbar-collapse" id="demo">
+				<ul class="navbar-nav ms-auto">
+					<li class="nav-item"><a href="#" class="nav-link">Home</a></li>
+					<!---dropdown → main container
+					
+					dropdown-toggle → makes button clickable with arrow
+						data-bs-toggle="dropdown" → tells Bootstrap to open menu
+						dropdown-menu → hidden list
+						dropdown-item → each option inside menu-->
+					<li class="nav-item"><a href="#" class="nav-link">Pages</a>
+						
+					</li>
+					<li class="nav-item"><a href="#" class="nav-link">Shop</a></li>
+					<li class="nav-item"><a href="#" class="nav-link">Services</a></li>
+					<li class="nav-item"><a href="#" class="nav-link">Blog</a></li>
+					<li class="nav-item"><a href="#" class="nav-link">Contect</a></li>
+					<li class="nav-item" id="get"><a href="#" class="nav-link">GET PRO</a></li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<!---carousel = a slideshow (images/text rotate automatically or on button click)
+		slide = gives animation effect (smooth sliding movement)
+		👉 So, carousel slide together means:
+		“Create a slideshow with sliding animation-->
+	<div id="info" class="carousel slide" data-bs-ride="carousel">
+		<div class="carousel-indicators">
+			<!---carousel-indicators → container for dots
+				data-bs-slide-to="0" → go to first slide
+				data-bs-slide-to="1" → go to second slide
+				active → shows current slide-->
+			<button type="button" class="active" data-bs-target="#info" data-bs-slide-to="0"></button>
+			<button type="button" data-bs-target="#info" data-bs-slide-to="1"></button>
+			<button type="button" data-bs-target="#info" data-bs-slide-to="2"></button>
+		</div>
+		<div class="carousel-inner">
+			<div class="carousel-item active position-relative">
+				<img src="banner-img1.jpg" alt="img1">
+				<div class="text position-absolute">
+					<h1 class="text-white">Experience The Art Of<br>Grooming And Style</h1>
+					<div class="click"><a href="#" class="btn">BOOK AN APPOINTMENT</a></div>
+				</div>
+			</div>
+			<div class="carousel-item position-relative">
+				<img src="banner-img2.jpg" alt="img2">
+				<div class="text position-absolute">
+					<h1 class="text-white">Refine Your Look With<br>Expert Barbes</h1>
+					<div class="click"><a href="#" class="btn">BOOK AN APPOINTMENT</a></div>
+				</div>
+			</div>
+			<div class="carousel-item position-relative">
+				<img src="banner-img3.jpg" alt="img3">
+				<div class="text position-absolute">
+					<h1 class="text-white">Classic Cuts & Modern<br>Style For Every<br>Gentleman</h1>
+					<div class="click"><a href="#" class="btn">BOOK AN APPOINTMENT</a></div>
+				</div>
+			</div>
+		</div>
+		<button type="button" class="carousel-control-prev car-btn " data-bs-target="#info" data-bs-slide="prev">
+			<span class="carousel-control-prev-icon"></span>
+		</button>
+		<button type="button" class="carousel-control-next car-btn" data-bs-target="#info" data-bs-slide="next" >
+			<span class="carousel-control-next-icon"></span>
+		</button>
+	</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" ></script>
+  </body>
+</html>
